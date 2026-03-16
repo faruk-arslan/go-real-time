@@ -1,4 +1,4 @@
-# Go Real-Time Project
+# Go Real-Time Project test-commit
 
 This project is a real-time application built using Go. It demonstrates how to handle real-time  communication using Server-Sent-Events (SSE).
 
